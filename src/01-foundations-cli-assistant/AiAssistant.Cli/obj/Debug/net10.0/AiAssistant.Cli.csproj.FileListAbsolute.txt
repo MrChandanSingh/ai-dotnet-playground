@@ -1,0 +1,14 @@
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.AssemblyInfoInputs.cache
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.AssemblyInfo.cs
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.csproj.CoreCompileInputs.cache
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\bin\Debug\net10.0\AiAssistant.Cli.exe
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\bin\Debug\net10.0\AiAssistant.Cli.deps.json
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\bin\Debug\net10.0\AiAssistant.Cli.runtimeconfig.json
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\bin\Debug\net10.0\AiAssistant.Cli.dll
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\bin\Debug\net10.0\AiAssistant.Cli.pdb
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.dll
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\refint\AiAssistant.Cli.dll
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.pdb
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\AiAssistant.Cli.genruntimeconfig.cache
+D:\Gen-API\ai-dotnet-playground\src\01-foundations-cli-assistant\AiAssistant.Cli\obj\Debug\net10.0\ref\AiAssistant.Cli.dll
